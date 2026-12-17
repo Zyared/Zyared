@@ -1,4 +1,4 @@
-<img width="100%" src="./assets/terminal.svg" alt="Zyared — ARASAKA × TALIA · Windows, Android and interface design">
+<p align="center"><img width="58%" src="./assets/terminal.svg" alt="Zyared — ARASAKA × TALIA · Windows, Android and interface design"><a href="./assets/talia.svg"><img width="42%" src="./assets/talia.svg" alt="Talia Yang rendered in ASCII"></a></p>
 
 I build desktop tools and customize Windows, Android and Steam. My Cyberdeck projects bring the same visual language to the desktop and the apps I use every day.
 
@@ -13,3 +13,5 @@ I build desktop tools and customize Windows, Android and Steam. My Cyberdeck pro
 <a href="https://github.com/Zyared?tab=repositories"><img width="100%" src="./assets/activity.svg" alt="Public repositories, stars, contributions, longest streak and repository counts by primary language"></a>
 
 <img width="100%" src="./assets/logout.svg" alt="Session terminated">
+
+<sub>[Talia Yang in plain text](./assets/talia.txt) · Portrait based on [Massiv’s Workshop scene](https://steamcommunity.com/sharedfiles/filedetails/?id=3851678152)</sub>
