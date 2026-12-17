@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="194" height="177" viewBox="0 0 194 177">
+<title>Batchfile</title>
+<style>
+@media(prefers-reduced-motion:no-preference){
+.b{animation:blink 2s ease-in-out infinite alternate}
+.spin{animation:spin 18s linear infinite;transform-origin:476px 112px}
+.scan{animation:scan 4s ease-in-out infinite alternate}
+.flow{animation:flow 4s linear infinite}
+@keyframes blink{to{opacity:.24}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes scan{to{transform:translateY(96px)}}
+@keyframes flow{to{stroke-dashoffset:-160}}
+}
+</style>
+<defs>
+<radialGradient id="light" cx="80%" cy="48%" r="54%"><stop stop-color="#54061b"/><stop offset="1" stop-color="#0a070a"/></radialGradient>
+<pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".85" fill="#bd334c" opacity=".42"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="#09070a"/>
+<path d="M60 20H134L155 41V91L134 112H60L39 91V41Z" fill="none" stroke="#ac1837" stroke-width="2" /><path d="M39 65V41L60 20H87M155 64V91L134 112H112" fill="none" stroke="#ff2349" stroke-width="4" class="b"/><text x="97" y="81" font-family="Consolas,monospace" font-size="41" font-weight="bold" fill="#ffedef" text-anchor="middle" letter-spacing="0">BAT</text><text x="97" y="151" font-family="Consolas,monospace" font-size="22" font-weight="bold" fill="#d0acb6" text-anchor="middle" letter-spacing="0">Batchfile</text>
+</svg>

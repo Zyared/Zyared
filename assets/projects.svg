@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="66" viewBox="0 0 1200 66">
+<title>Selected work</title>
+<style>
+@media(prefers-reduced-motion:no-preference){
+.b{animation:blink 2s ease-in-out infinite alternate}
+.spin{animation:spin 18s linear infinite;transform-origin:476px 112px}
+.scan{animation:scan 4s ease-in-out infinite alternate}
+.flow{animation:flow 4s linear infinite}
+@keyframes blink{to{opacity:.24}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes scan{to{transform:translateY(96px)}}
+@keyframes flow{to{stroke-dashoffset:-160}}
+}
+</style>
+<defs>
+<radialGradient id="light" cx="80%" cy="48%" r="54%"><stop stop-color="#54061b"/><stop offset="1" stop-color="#0a070a"/></radialGradient>
+<pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".85" fill="#bd334c" opacity=".42"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="#09070a"/>
+<rect x="0" y="0" width="74" height="66" fill="#ff2349" /><text x="37" y="43" font-family="Consolas,monospace" font-size="29" font-weight="bold" fill="#060409" text-anchor="middle" letter-spacing="0">01</text><text x="97" y="44" font-family="Consolas,monospace" font-size="29" font-weight="bold" fill="#ffedef" text-anchor="start" letter-spacing="4">SELECTED WORK</text><path d="M435 33H1160" fill="none" stroke="#531523" stroke-width="2" /><path d="M435 33H1160" fill="none" stroke="#ff2349" stroke-width="3" class="flow" stroke-dasharray="35 125"/><path d="M1141 48l11-30" fill="none" stroke="#ff2349" stroke-width="6" /><path d="M1154 48l11-30" fill="none" stroke="#ff2349" stroke-width="6" /><path d="M1167 48l11-30" fill="none" stroke="#ff2349" stroke-width="6" /><path d="M1180 48l11-30" fill="none" stroke="#ff2349" stroke-width="6" />
+</svg>

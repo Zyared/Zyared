@@ -1,10 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="584" height="155" viewBox="0 0 584 155">
-<style>text{font-family:Consolas,monospace;font-weight:bold}.pulse{animation:pulse 2s ease-in-out infinite alternate}@keyframes pulse{to{opacity:.25}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<rect width="100%" height="100%" fill="#030304"/>
-<path d="M0 0H584V155H0Z" fill="#0d090c"/><path d="M0 1H170L182 13H540" fill="none" stroke="#902033" stroke-width="2"/>
-<path d="M3 11A26 9 0 1 0 55 11A26 9 0 1 0 3 11V42A26 9 0 0 0 55 42V11M3 26A26 9 0 0 0 55 26" transform="translate(30 53)" fill="none" stroke="#ff153c" stroke-width="3"/>
-<text x="118" y="44" fill="#ff153c" font-size="16" letter-spacing="2">PROJECT    /    03</text><g style="font-family:Arial"><text x="116" y="85" fill="#fff1ee" font-size="32" letter-spacing="0">SqlScan</text></g>
-<text x="118" y="124" fill="#d6adb5" font-size="19" letter-spacing="0">C++   /   Desktop</text>
-<path class="pulse" d="M533 52L555 30M536 30H555V49" stroke="#ff153c" stroke-width="3" fill="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="220" viewBox="0 0 590 220">
+<title>SqlScan</title>
+<style>
+@media(prefers-reduced-motion:no-preference){
+.b{animation:blink 2s ease-in-out infinite alternate}
+.spin{animation:spin 18s linear infinite;transform-origin:476px 112px}
+.scan{animation:scan 4s ease-in-out infinite alternate}
+.flow{animation:flow 4s linear infinite}
+@keyframes blink{to{opacity:.24}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes scan{to{transform:translateY(96px)}}
+@keyframes flow{to{stroke-dashoffset:-160}}
+}
+</style>
+<defs>
+<radialGradient id="light" cx="80%" cy="48%" r="54%"><stop stop-color="#54061b"/><stop offset="1" stop-color="#0a070a"/></radialGradient>
+<pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".85" fill="#bd334c" opacity=".42"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="#09070a"/>
+<rect x="0" y="0" width="590" height="220" fill="url(#light)" /><rect x="326" y="0" width="264" height="220" fill="url(#dots)" /><path d="M407 77v27a65 19 0 0 0 130 0v-27" fill="none" stroke="#ff2349" stroke-width="2" style="fill:#230716"/><ellipse cx="472" cy="77" rx="65" ry="19" fill="#49081b" stroke="#ff4862" stroke-width="2"/><rect x="488" y="101" width="5" height="5" fill="#ffedef" /><rect x="497" y="100" width="5" height="5" fill="#ff2349" /><rect x="506" y="99" width="5" height="5" fill="#ff2349" /><path d="M407 112v27a65 19 0 0 0 130 0v-27" fill="none" stroke="#ff2349" stroke-width="2" style="fill:#230716"/><ellipse cx="472" cy="112" rx="65" ry="19" fill="#49081b" stroke="#ff4862" stroke-width="2"/><rect x="488" y="136" width="5" height="5" fill="#ffedef" /><rect x="497" y="135" width="5" height="5" fill="#ff2349" /><rect x="506" y="134" width="5" height="5" fill="#ff2349" /><path d="M407 147v27a65 19 0 0 0 130 0v-27" fill="none" stroke="#ff2349" stroke-width="2" style="fill:#230716"/><ellipse cx="472" cy="147" rx="65" ry="19" fill="#49081b" stroke="#ff4862" stroke-width="2"/><rect x="488" y="171" width="5" height="5" fill="#ffedef" /><rect x="497" y="170" width="5" height="5" fill="#ff2349" /><rect x="506" y="169" width="5" height="5" fill="#ff2349" /><path d="M384 64H560" fill="none" stroke="#ffedef" stroke-width="2" class="scan"/><path d="M384 64H560" fill="none" stroke="#ff2349" stroke-width="12" opacity=".3" class="scan"/><path d="M0 2H140L154 16H316" fill="none" stroke="#ff2349" stroke-width="3" /><text x="25" y="55" font-family="Consolas,monospace" font-size="19" font-weight="bold" fill="#ff2349" text-anchor="start" letter-spacing="2">03  /  C++</text><text x="24" y="100" font-family="Arial,sans-serif" font-size="31" font-weight="bold" fill="#ffedef" text-anchor="start" letter-spacing="0">SqlScan</text><text x="25" y="135" font-family="Consolas,monospace" font-size="21" font-weight="bold" fill="#d0acb6" text-anchor="start" letter-spacing="0">Offline log analysis</text><text x="25" y="193" font-family="Consolas,monospace" font-size="17" font-weight="bold" fill="#ffedef" text-anchor="start" letter-spacing="2">OPEN REPO</text><path d="M153 192l16-16m-15 0h15v15" fill="none" stroke="#ff2349" stroke-width="3" />
 </svg>
