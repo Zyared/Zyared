@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="584" height="155" viewBox="0 0 584 155">
+<style>text{font-family:Consolas,monospace;font-weight:bold}.pulse{animation:pulse 2s ease-in-out infinite alternate}@keyframes pulse{to{opacity:.25}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="100%" height="100%" fill="#030304"/>
+<path d="M0 0H584V155H0Z" fill="#0d090c"/><path d="M0 1H170L182 13H540" fill="none" stroke="#902033" stroke-width="2"/>
+<path d="M0 5H58V46H0ZM0 16H58M9 10H14M19 10H24M12 24V39M20 25H48M20 33H39" transform="translate(30 53)" fill="none" stroke="#ff153c" stroke-width="3"/>
+<text x="118" y="44" fill="#ff153c" font-size="16" letter-spacing="2">PROJECT    /    02</text><g style="font-family:Arial"><text x="116" y="85" fill="#fff1ee" font-size="32" letter-spacing="0">Steam Cyberdeck</text></g>
+<text x="118" y="124" fill="#d6adb5" font-size="19" letter-spacing="0">CSS   /   Steam UI</text>
+<path class="pulse" d="M533 52L555 30M536 30H555V49" stroke="#ff153c" stroke-width="3" fill="none"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="76" viewBox="0 0 1200 76">
+<style>text{font-family:Consolas,monospace;font-weight:bold}.pulse{animation:pulse 2s ease-in-out infinite alternate}@keyframes pulse{to{opacity:.25}}.run{animation:run 3s linear infinite}@keyframes run{to{stroke-dashoffset:-560}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="100%" height="100%" fill="#030304"/>
+<text x="30" y="47" fill="#fff1ee" font-size="19" letter-spacing="2">> SESSION TERMINATED</text><text class="pulse" x="290" y="47" fill="#ff153c" font-size="19" letter-spacing="2">█</text><text x="968" y="47" fill="#ff153c" font-size="17" letter-spacing="2">アラサカ  //  末端</text><path stroke="#781528" d="M350 40H910"/><path class="run" stroke="#ff153c" stroke-width="3" stroke-dasharray="80 480" d="M350 40H910"/>
+</svg>
